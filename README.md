@@ -1,5 +1,9 @@
 # 🇫🇷 法语语法练习 · Grammaire française
 
+在 ChatGPT 里学习时，从[学习记录](学习记录.md)接着上次的问题，也可以从[资料索引](KB/README.md)挑一个想练的主题。每周回顾时，先用一两个新句子重练最近的疑问，再根据回答决定下一题。
+
+## 现有网页版练习工具
+
 A free, installable web app (PWA) for daily **French grammar training (B1 → B2-C1)**.
 每天约 45 分钟：错题重练 → 双语法主题 → 动词变位 → 双篇语法阅读。
 讲解用**中文**，内容用法语。进度保存在你手机本地（localStorage）。
