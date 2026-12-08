@@ -2,7 +2,9 @@
 
 在 ChatGPT 里学习时，从[学习记录](学习记录.md)接着上次的问题，也可以从[资料索引](KB/README.md)挑一个想练的主题。每周回顾时，先用一两个新句子重练最近的疑问，再根据回答决定下一题。
 
-## 现有网页版练习工具
+现在请在 [Atelier français · 法语练习室](https://atelier-francais-vivian.silverforum3.chatgpt.site) 选择知识点、完成专项练习并订正。旧网页入口会转到新 Site。
+
+## 旧版练习工具（已停用）
 
 A free, installable web app (PWA) for daily **French grammar training (B1 → B2-C1)**.
 每天约 45 分钟：错题重练 → 双语法主题 → 动词变位 → 双篇语法阅读。
